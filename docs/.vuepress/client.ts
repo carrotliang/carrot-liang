@@ -6,6 +6,7 @@ import { defineClientConfig } from 'vuepress/client'
 
 // import CustomComponent from './theme/components/Custom.vue'
 
+import CarrotrayDownload from './theme/components/CarrotrayDownload.vue'
 import './theme/styles/custom.css'
 
 export default defineClientConfig({
@@ -16,6 +17,7 @@ export default defineClientConfig({
     // app.component('NpmBadgeGroup', NpmBadgeGroup)
     // app.component('Swiper', Swiper) // you should install `swiper`
 
+    app.component('CarrotrayDownload', CarrotrayDownload)
     // your custom components
     // app.component('CustomComponent', CustomComponent)
   },

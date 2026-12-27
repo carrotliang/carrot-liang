@@ -77,3 +77,38 @@
   display: inline-block;
   vertical-align: text-top;
 }
+
+.carrotray-screenshots {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  align-items: center;
+  gap: 24px;
+  margin: 16px 0 10px;
+}
+
+.carrotray-menu {
+  display: grid;
+  gap: 10px;
+}
+
+.carrotray-screenshots img {
+  border-radius: 10px;
+  box-shadow: 0 0 0 1px var(--vp-c-divider), 0 6px 20px rgb(0 0 0 / 10%);
+}
+
+.carrotray-menu .no-view {
+  box-sizing: content-box;
+  padding: 4px 8px;
+  background: #343942;
+}
+
+.vp-doc .carrotray-menu img + img {
+  width: min(100%, 320px);
+  margin-inline: auto;
+}
+
+@media (max-width: 640px) {
+  .carrotray-screenshots {
+    grid-template-columns: 1fr;
+  }
+}
