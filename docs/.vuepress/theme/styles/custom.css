@@ -78,6 +78,18 @@
   vertical-align: text-top;
 }
 
+.erp-payment-post :is(.vp-doc-title, .vp-doc h2, .breadcrumb.current) {
+  text-wrap: balance;
+}
+
+.erp-payment-post h1.vp-doc-title {
+  font-size: clamp(1.25rem, 6vw, 1.625rem);
+}
+
+.erp-payment-post .vp-doc img {
+  aspect-ratio: 2 / 1;
+}
+
 .carrotray-screenshots {
   display: grid;
   grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
