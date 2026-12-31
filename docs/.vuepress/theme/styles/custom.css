@@ -78,16 +78,37 @@
   vertical-align: text-top;
 }
 
-.erp-payment-post :is(.vp-doc-title, .vp-doc h2, .breadcrumb.current) {
+.erp-payment-post :is(.vp-doc-title, .vp-doc h2, .breadcrumb.current),
+.year-end-loan-post :is(.vp-doc h2, .breadcrumb.current) {
   text-wrap: balance;
 }
 
-.erp-payment-post h1.vp-doc-title {
+:is(.erp-payment-post, .year-end-loan-post) h1.vp-doc-title {
   font-size: clamp(1.25rem, 6vw, 1.625rem);
 }
 
-.erp-payment-post .vp-doc img {
+:is(.erp-payment-post, .year-end-loan-post) .vp-doc img {
   aspect-ratio: 2 / 1;
+}
+
+@media (max-width: 540px) {
+  .year-end-loan-post h1.vp-doc-title {
+    max-width: 11.3em;
+  }
+
+  .year-end-loan-post .vp-doc :is(th, td) {
+    padding: 8px 4px;
+    font-size: 0.8125rem;
+    text-wrap: balance;
+  }
+
+  .year-end-loan-post .vp-doc th:first-child {
+    width: 41%;
+  }
+
+  .year-end-loan-post .vp-doc td:not(:first-child) {
+    white-space: nowrap;
+  }
 }
 
 .carrotray-screenshots {
